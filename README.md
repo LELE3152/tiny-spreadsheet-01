@@ -1,2 +1,0 @@
-Tiny spreadsheet.
-MIT
